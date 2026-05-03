@@ -1,0 +1,32 @@
+### IntelliJ IDEA ###
+out/
+!**/src/main/**/out/
+!**/src/test/**/out/
+.kotlin
+.idea
+*.iml
+
+### Compiled Java files ###
+*.class
+
+### Python ###
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+
+### Project Specific Temporary Files ###
+# Task 2 IPC files
+ipc_log.txt
+request.txt
+response.txt
+*.ready
+shared.dat
+
+### OS Specific ###
+.DS_Store
+Thumbs.db
+
+### VS Code ###
+.vscode/
